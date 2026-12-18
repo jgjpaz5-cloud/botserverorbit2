@@ -5,7 +5,7 @@ function createBot() {
         host: 'orbit.mcsh.gg', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 25565,                // Puerto predeterminado de Minecraft
         username: 'shadow777',    // Nombre genérico del bot/NPC dentro del juego
-        version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
+        version: '1.20.4'               // Versión estable compatible con tu servidor
     });
 
     bot.on('spawn', () => {
