@@ -5,7 +5,7 @@ function createBot() {
         host: 'orbit.mcsh.gg',
         port: 25565,
         username: 'shadow777',
-        version: '1.20.4'
+        version: '1.18.2'
     });
 
     bot.on('spawn', () => {
@@ -56,4 +56,3 @@ function createBot() {
 }
 
 createBot();
-
